@@ -1,20 +1,20 @@
 {
-  "name": "docvortex",
-  "package": "docvortex",
-  "version": "1.0.0",
-  "title": "مكتبة docvortex — مكتبة docvortex للغة APL للغة APL",
-  "description": "مكتبة docvortex للغة APL. كلمات عربية للغة APL تلف حزمة docvortex.",
-  "entry": "docvortex_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "docvortex"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "docvortex"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-docvortex"
+ "name": "docvortex",
+ "package": "docvortex",
+ "version": "1.0.0",
+ "title": "مكتبة docvortex للغة APL",
+ "description": "مكتبة docvortex للغة APL. كلمات عربية للغة APL تلف حزمة docvortex.",
+ "entry": "docvortex_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "docvortex"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "docvortex"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-docvortex"
 }
