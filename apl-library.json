@@ -3,7 +3,7 @@
  "package": "docvortex",
  "version": "1.0.0",
  "title": "مكتبة docvortex للغة APL",
- "description": "مكتبة docvortex للغة APL. كلمات عربية للغة APL تلف حزمة docvortex.",
+ "description": "تحليل المستندات متعددة الصيغ وتحويلها بأسماء عربية: القراءة والتحليل والمعالجة اللاحقة.",
  "entry": "docvortex_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
